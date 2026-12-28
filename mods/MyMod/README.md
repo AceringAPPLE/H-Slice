@@ -16,4 +16,7 @@ Song titles and the overall theme remain undecided.
 - `characters/`, `images/`, `stages/`, `weeks/`, `scripts/`, `shaders/`, `custom_events/`, and `custom_notetypes/`: corresponding mod assets and definitions.
 - `music/`: additional music loaded by scripts, not the week's song tracks.
 
-This is the template scaffold only. No charts, audio, character assets, stages, or week definitions have been added yet. The template's binary `pack.png` icon is not included in this GitHub import and can be added later.
+## Installed character
+- `rip`: character definition in `characters/rip.json`; Sparrow atlas metadata in `images/characters/rip.xml`; the matching `images/characters/rip.png` spritesheet still needs to be added. The character currently uses the built-in `face` health icon because no custom icon was included.
+
+This remains a scaffold: no charts, audio, stages, or week definitions have been added yet. The template's binary `pack.png` icon is not included in this GitHub import and can be added later.
