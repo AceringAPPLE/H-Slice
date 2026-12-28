@@ -1,0 +1,2 @@
+This is NOT where you should put your custom week's songs.
+This is for music that can be loaded through a Lua playSound method.
