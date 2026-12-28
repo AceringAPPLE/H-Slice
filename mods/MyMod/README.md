@@ -20,3 +20,9 @@ Song titles and the overall theme remain undecided.
 - `rip`: character definition in `characters/rip.json`; Sparrow atlas metadata in `images/characters/rip.xml`; the matching `images/characters/rip.png` spritesheet still needs to be added. The character currently uses the built-in `face` health icon because no custom icon was included.
 
 This remains a scaffold: no charts, audio, stages, or week definitions have been added yet. The template's binary `pack.png` icon is not included in this GitHub import and can be added later.
+
+## Installed characters
+- `rip`: definition at `characters/rip.json`; atlas metadata at `images/characters/rip.xml`; upload `images/characters/rip.png` from the Rip Sparrow ZIP.
+- `happy`: definition at `characters/happy.json`; atlas metadata at `images/characters/happy.xml`; upload `images/characters/happy.png` from the Happy Sparrow ZIP.
+
+Happy contains 22 frames across 10 poses: idle, four sing directions, Success, and four directional Dodge poses. The additional poses are included as named animations, but triggering them may require chart events or scripting supported by the engine.
