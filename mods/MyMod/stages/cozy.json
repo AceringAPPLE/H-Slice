@@ -3,16 +3,16 @@
   "defaultZoom": 0.9,
   "stageUI": "normal",
   "boyfriend": [
-    242.7531352054223,
-    24.06812779334112
+    1080,
+    487
   ],
   "girlfriend": [
-    400,
-    130
+    700,
+    300
   ],
   "opponent": [
-    38.23726926037983,
-    6.955755188597695
+    330,
+    418
   ],
   "hide_girlfriend": true,
   "camera_boyfriend": [
@@ -33,11 +33,11 @@
       "type": "sprite",
       "name": "home-question-mark",
       "image": "stages/cozy/home-question-mark",
-      "x": 159.8273866562871,
-      "y": -2.1564901009798376,
+      "x": 0,
+      "y": 0,
       "scale": [
-        0.4579035151753204,
-        0.45733185036236745
+        1.05,
+        1.05
       ],
       "scroll": [
         0.77,
@@ -55,11 +55,11 @@
       "type": "sprite",
       "name": "home",
       "image": "stages/cozy/home",
-      "x": 53.10218099927155,
-      "y": -10.393209195897583,
+      "x": 0,
+      "y": 0,
       "scale": [
-        0.4455290093703997,
-        0.44497279337867635
+        1.05,
+        1.05
       ],
       "scroll": [
         1,
