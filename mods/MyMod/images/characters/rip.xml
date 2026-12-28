@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TextureAtlas imagePath="rip.png">
   <SubTexture name="idle0000" x="0" y="0" width="512" height="512"/>
-  <SubTexture name="singLEFT0000" x="514" y="0" width="487" height="551" frameX="46" frameY="48" frameWidth="512" frameHeight="512"/>
+  <SubTexture name="singLEFT0000" x="514" y="0" width="487" height="552" frameX="46" frameY="48" frameWidth="512" frameHeight="512"/>
   <SubTexture name="singLEFT0001" x="1003" y="0" width="518" height="527" frameX="110" frameY="24" frameWidth="512" frameHeight="512"/>
   <SubTexture name="singDOWN0000" x="1523" y="0" width="493" height="414" frameX="-5" frameY="-90" frameWidth="512" frameHeight="512"/>
-  <SubTexture name="singDOWN0001" x="0" y="553" width="483" height="353" frameX="-16" frameY="-151" frameWidth="512" frameHeight="512"/>
-  <SubTexture name="singUP0000" x="485" y="553" width="518" height="488" frameX="12" frameY="-15" frameWidth="512" frameHeight="512"/>
-  <SubTexture name="singUP0001" x="1005" y="553" width="525" height="542" frameX="50" frameY="38" frameWidth="512" frameHeight="512"/>
-  <SubTexture name="singRIGHT0000" x="1532" y="553" width="486" height="497" frameX="-84" frameY="-7" frameWidth="512" frameHeight="512"/>
-  <SubTexture name="singRIGHT0001" x="0" y="1097" width="489" height="510" frameX="-165" frameY="7" frameWidth="512" frameHeight="512"/>
+  <SubTexture name="singDOWN0001" x="0" y="554" width="484" height="387" frameX="-15" frameY="-117" frameWidth="512" frameHeight="512"/>
+  <SubTexture name="singUP0000" x="486" y="554" width="518" height="489" frameX="11" frameY="-15" frameWidth="512" frameHeight="512"/>
+  <SubTexture name="singUP0001" x="1006" y="554" width="525" height="542" frameX="50" frameY="38" frameWidth="512" frameHeight="512"/>
+  <SubTexture name="singRIGHT0000" x="1533" y="554" width="486" height="497" frameX="-84" frameY="-7" frameWidth="512" frameHeight="512"/>
+  <SubTexture name="singRIGHT0001" x="0" y="1098" width="489" height="510" frameX="-165" frameY="7" frameWidth="512" frameHeight="512"/>
 </TextureAtlas>
