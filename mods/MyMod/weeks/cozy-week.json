@@ -1,0 +1,27 @@
+{
+  "songs": [
+    [
+      "Cozy",
+      "rip",
+      [
+        146,
+        113,
+        253
+      ]
+    ]
+  ],
+  "weekCharacters": [
+    "rip",
+    "Happy",
+    "gf"
+  ],
+  "weekBackground": "stage",
+  "weekBefore": "",
+  "storyName": "Cozy",
+  "weekName": "Cozy",
+  "startUnlocked": true,
+  "hiddenUntilUnlocked": false,
+  "hideStoryMode": false,
+  "hideFreeplay": false,
+  "difficulties": ""
+}
