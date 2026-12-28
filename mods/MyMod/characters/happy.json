@@ -1,0 +1,166 @@
+{
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "idle",
+      "fps": 24,
+      "loop": true,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singLEFT",
+      "name": "singLEFT",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singDOWN",
+      "name": "singDOWN",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singUP",
+      "name": "singUP",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "singRIGHT",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "Success",
+      "name": "Success",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "Left_Dodge",
+      "name": "Left_Dodge",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        -20,
+        0
+      ]
+    },
+    {
+      "anim": "Down_Dodge",
+      "name": "Down_Dodge",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "Up_Dodge",
+      "name": "Up_Dodge",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "Right_Dodge",
+      "name": "Right_Dodge",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        20,
+        0
+      ]
+    }
+  ],
+  "image": "characters/happy",
+  "scale": 1,
+  "sing_duration": 4,
+  "healthicon": "face",
+  "position": [
+    0,
+    0
+  ],
+  "camera_position": [
+    0,
+    0
+  ],
+  "flip_x": false,
+  "no_antialiasing": false,
+  "healthbar_colors": [
+    166,
+    211,
+    136
+  ],
+  "vocals_file": ""
+}
