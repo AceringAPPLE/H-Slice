@@ -48,7 +48,8 @@
       "angle": 0,
       "antialiasing": true,
       "flipX": false,
-      "flipY": false
+      "flipY": false,
+      "filters": 3
     },
     {
       "type": "sprite",
@@ -69,7 +70,8 @@
       "angle": 0,
       "antialiasing": true,
       "flipX": false,
-      "flipY": false
+      "flipY": false,
+      "filters": 3
     },
     {
       "type": "dad"
