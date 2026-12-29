@@ -1,0 +1,79 @@
+{
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singLEFT",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        18,
+        0
+      ]
+    },
+    {
+      "anim": "singDOWN",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        -18
+      ]
+    },
+    {
+      "anim": "singUP",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        0,
+        18
+      ]
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        -18,
+        0
+      ]
+    }
+  ],
+  "image": "characters/rip-fate",
+  "scale": 1.6,
+  "sing_duration": 1,
+  "healthicon": "face",
+  "position": [
+    0,
+    0
+  ],
+  "camera_position": [
+    0,
+    0
+  ],
+  "flip_x": false,
+  "no_antialiasing": false,
+  "healthbar_colors": [
+    146,
+    113,
+    253
+  ],
+  "vocals_file": ""
+}

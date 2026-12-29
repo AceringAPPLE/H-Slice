@@ -1,0 +1,83 @@
+{
+  "directory": "",
+  "defaultZoom": 0.75,
+  "stageUI": "normal",
+  "boyfriend": [
+    2669,
+    1186
+  ],
+  "girlfriend": [
+    2669,
+    1186
+  ],
+  "opponent": [
+    1357,
+    1256
+  ],
+  "hide_girlfriend": true,
+  "camera_boyfriend": [
+    0,
+    0
+  ],
+  "camera_opponent": [
+    0,
+    0
+  ],
+  "camera_girlfriend": [
+    0,
+    0
+  ],
+  "camera_speed": 1,
+  "objects": [
+    {
+      "type": "sprite",
+      "name": "fate-bg",
+      "image": "stages/fate/bg",
+      "x": 0,
+      "y": 0,
+      "scale": [
+        5.2048,
+        3.8917
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "color": "FFFFFF",
+      "alpha": 1,
+      "angle": 0,
+      "antialiasing": true,
+      "flipX": false,
+      "flipY": false,
+      "filters": 3
+    },
+    {
+      "type": "sprite",
+      "name": "fate-land",
+      "image": "stages/fate/land",
+      "x": 2749,
+      "y": 1518,
+      "scale": [
+        1,
+        1
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "color": "FFFFFF",
+      "alpha": 1,
+      "angle": 0,
+      "antialiasing": true,
+      "flipX": false,
+      "flipY": false,
+      "filters": 3
+    },
+    {
+      "type": "dad"
+    },
+    {
+      "type": "boyfriend"
+    }
+  ]
+}
