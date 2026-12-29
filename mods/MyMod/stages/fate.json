@@ -3,16 +3,16 @@
   "defaultZoom": 0.75,
   "stageUI": "normal",
   "boyfriend": [
-    2669,
-    1186
+    2603,
+    1134
   ],
   "girlfriend": [
-    2669,
-    1186
+    2603,
+    1134
   ],
   "opponent": [
-    1357,
-    1256
+    1177,
+    1076
   ],
   "hide_girlfriend": true,
   "camera_boyfriend": [
@@ -55,8 +55,8 @@
       "type": "sprite",
       "name": "fate-land",
       "image": "stages/fate/land",
-      "x": 2749,
-      "y": 1518,
+      "x": 2563,
+      "y": 1306,
       "scale": [
         1,
         1
