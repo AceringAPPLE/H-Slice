@@ -1,12 +1,10 @@
--- FATE stage: Rip floats up and down
-local baseY = nil
-local AMPLITUDE = 80    -- pixels
-local PERIOD = 3000     -- milliseconds per full bob
-function onCreatePost()
-    baseY = getProperty('dad.y')
-end
+-- Rip floats like in AYS: y = start + 240 * sin(seconds * 20), times the stage scale.
+-- Done through the sprite offset so the camera does not chase him.
+local AMPLITUDE = 384
+local SPEED = 20
+local animY = {idle = 0, singLEFT = 0, singDOWN = -18, singUP = 18, singRIGHT = 0}
 function onUpdatePost(elapsed)
-    if baseY then
-        setProperty('dad.y', baseY + math.sin(getSongPosition() / PERIOD * math.pi * 2) * AMPLITUDE)
-    end
+    local anim = getProperty('dad.animation.curAnim.name')
+    local bob = math.sin(getSongPosition() / 1000 * SPEED) * AMPLITUDE
+    setProperty('dad.offset.y', (animY[anim] or 0) - bob)
 end
