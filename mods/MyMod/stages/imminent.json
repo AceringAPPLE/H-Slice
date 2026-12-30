@@ -1,0 +1,83 @@
+{
+  "directory": "",
+  "defaultZoom": 0.6,
+  "stageUI": "normal",
+  "boyfriend": [
+    3080,
+    1340
+  ],
+  "girlfriend": [
+    3080,
+    1340
+  ],
+  "opponent": [
+    1534,
+    1418
+  ],
+  "hide_girlfriend": true,
+  "camera_boyfriend": [
+    0,
+    0
+  ],
+  "camera_opponent": [
+    0,
+    0
+  ],
+  "camera_girlfriend": [
+    0,
+    0
+  ],
+  "camera_speed": 1,
+  "objects": [
+    {
+      "type": "sprite",
+      "name": "imminent-bg",
+      "image": "stages/imminent/bg",
+      "x": 0,
+      "y": 0,
+      "scale": [
+        4.3097,
+        4.9067
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "color": "FFFFFF",
+      "alpha": 1,
+      "angle": 0,
+      "antialiasing": true,
+      "flipX": false,
+      "flipY": false,
+      "filters": 3
+    },
+    {
+      "type": "sprite",
+      "name": "imminent-land",
+      "image": "stages/imminent/land",
+      "x": 3021,
+      "y": 1700,
+      "scale": [
+        1,
+        1
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "color": "FFFFFF",
+      "alpha": 1,
+      "angle": 0,
+      "antialiasing": true,
+      "flipX": false,
+      "flipY": false,
+      "filters": 3
+    },
+    {
+      "type": "dad"
+    },
+    {
+      "type": "boyfriend"
+    }
+  ]
+}
