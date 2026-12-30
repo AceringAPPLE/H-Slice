@@ -1,6 +1,6 @@
--- Spinning HUD, from the AYS "when started" script: every 0.1 s the target turns 60 degrees further
--- and the HUD glides to it over 1 s. It speeds up in the first few seconds, then stays steady.
-local STEP, WAIT, GLIDE = 60, 0.1, 1
+-- Spinning HUD, based on the AYS "when started" script but slowed down on request: every WAIT s the
+-- target turns STEP degrees further and the HUD glides to it over GLIDE s.
+local STEP, WAIT, GLIDE = 4.5, 0.1, 1    -- 45 degrees a second; change STEP to spin faster or slower
 local angle, from, target, t, timer = 0, 0, 0, 0, 0
 function onUpdatePost(elapsed)
     if getSongPosition() < 0 then return end
