@@ -1,18 +1,18 @@
 {
   "directory": "",
-  "defaultZoom": 0.8,
+  "defaultZoom": 0.75,
   "stageUI": "normal",
   "boyfriend": [
-    1164,
-    482
+    2579,
+    1175
   ],
   "girlfriend": [
-    1164,
-    482
+    2579,
+    1175
   ],
   "opponent": [
-    444,
-    378
+    1144,
+    1017
   ],
   "hide_girlfriend": true,
   "camera_boyfriend": [
@@ -36,8 +36,8 @@
       "x": 0,
       "y": 0,
       "scale": [
-        1,
-        1
+        1.0437,
+        1.0434
       ],
       "scroll": [
         1,
@@ -55,8 +55,8 @@
       "type": "sprite",
       "name": "res-sillyland",
       "image": "stages/resolution/sillyland",
-      "x": 807,
-      "y": 376,
+      "x": 2438,
+      "y": 1515,
       "scale": [
         1,
         1
@@ -77,8 +77,8 @@
       "type": "sprite",
       "name": "res-blue-land",
       "image": "stages/resolution/blue-land",
-      "x": -407,
-      "y": 159,
+      "x": -618,
+      "y": 1344,
       "scale": [
         1,
         1
