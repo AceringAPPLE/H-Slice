@@ -11,6 +11,9 @@ function watch() {
     PlayState.instance.callOnLuas('goSecret', []);
 }
 
+// H-Slice calls onCreate on every HScript file and reports an error if there is none.
+function onCreate() {}
+
 function onCreatePost() {
     PlayState.chartingMode = false;
     watching = true;
