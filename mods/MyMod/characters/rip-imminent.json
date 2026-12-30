@@ -1,0 +1,79 @@
+{
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        -150,
+        -150
+      ]
+    },
+    {
+      "anim": "singLEFT",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        -132,
+        -150
+      ]
+    },
+    {
+      "anim": "singDOWN",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        -150,
+        -168
+      ]
+    },
+    {
+      "anim": "singUP",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        -150,
+        -132
+      ]
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        -168,
+        -150
+      ]
+    }
+  ],
+  "image": "characters/rip-imminent",
+  "scale": 3.0,
+  "sing_duration": 1,
+  "healthicon": "face",
+  "position": [
+    0,
+    0
+  ],
+  "camera_position": [
+    0,
+    0
+  ],
+  "flip_x": false,
+  "no_antialiasing": false,
+  "healthbar_colors": [
+    163,
+    0,
+    0
+  ],
+  "vocals_file": ""
+}
