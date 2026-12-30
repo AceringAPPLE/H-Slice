@@ -1,0 +1,79 @@
+{
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        48,
+        47
+      ]
+    },
+    {
+      "anim": "singLEFT",
+      "name": "singLEFT",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        48,
+        47
+      ]
+    },
+    {
+      "anim": "singDOWN",
+      "name": "singDOWN",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        48,
+        47
+      ]
+    },
+    {
+      "anim": "singUP",
+      "name": "singUP",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        48,
+        47
+      ]
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "singRIGHT",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsets": [
+        48,
+        47
+      ]
+    }
+  ],
+  "image": "characters/happy-scared",
+  "scale": 0.814,
+  "sing_duration": 4,
+  "healthicon": "face",
+  "position": [
+    0,
+    0
+  ],
+  "camera_position": [
+    0,
+    0
+  ],
+  "flip_x": true,
+  "no_antialiasing": false,
+  "healthbar_colors": [
+    166,
+    211,
+    136
+  ],
+  "vocals_file": ""
+}
