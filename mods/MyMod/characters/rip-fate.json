@@ -7,8 +7,8 @@
       "loop": false,
       "indices": [],
       "offsets": [
-        0,
-        0
+        -105,
+        -105
       ]
     },
     {
@@ -18,8 +18,8 @@
       "loop": false,
       "indices": [],
       "offsets": [
-        18,
-        0
+        -87,
+        -105
       ]
     },
     {
@@ -29,8 +29,8 @@
       "loop": false,
       "indices": [],
       "offsets": [
-        0,
-        -18
+        -105,
+        -123
       ]
     },
     {
@@ -40,8 +40,8 @@
       "loop": false,
       "indices": [],
       "offsets": [
-        0,
-        18
+        -105,
+        -87
       ]
     },
     {
@@ -51,8 +51,8 @@
       "loop": false,
       "indices": [],
       "offsets": [
-        -18,
-        0
+        -123,
+        -105
       ]
     }
   ],
