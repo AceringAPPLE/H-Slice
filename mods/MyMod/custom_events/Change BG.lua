@@ -5,6 +5,6 @@ function onEvent(name, value1, value2)
     local image = 'stages/resolution/' .. value1
     if checkFileExists('images/' .. image .. '.png') then
         loadGraphic('res-bg', image)
-        setGraphicSize('res-bg', 2138, 1250)
+        setGraphicSize('res-bg', 4275, 2500)
     end
 end
