@@ -2,7 +2,7 @@
 -- Done through the sprite offset so the camera does not chase him.
 local AMPLITUDE = 384
 local SPEED = 20
-local animY = {idle = 0, singLEFT = 0, singDOWN = -18, singUP = 18, singRIGHT = 0}
+local animY = {idle = -105, singLEFT = -105, singDOWN = -123, singUP = -87, singRIGHT = -105}
 function onUpdatePost(elapsed)
     local anim = getProperty('dad.animation.curAnim.name')
     local bob = math.sin(getSongPosition() / 1000 * SPEED) * AMPLITUDE
