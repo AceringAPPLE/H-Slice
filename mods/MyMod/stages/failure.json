@@ -1,0 +1,83 @@
+{
+  "directory": "",
+  "defaultZoom": 0.9,
+  "stageUI": "normal",
+  "boyfriend": [
+    1224,
+    443
+  ],
+  "girlfriend": [
+    1224,
+    443
+  ],
+  "opponent": [
+    376,
+    326
+  ],
+  "hide_girlfriend": true,
+  "camera_boyfriend": [
+    0,
+    0
+  ],
+  "camera_opponent": [
+    0,
+    0
+  ],
+  "camera_girlfriend": [
+    0,
+    0
+  ],
+  "camera_speed": 1,
+  "objects": [
+    {
+      "type": "sprite",
+      "name": "sword-bg",
+      "image": "stages/failure/sword-bg",
+      "x": -152,
+      "y": -120,
+      "scale": [
+        1.9285,
+        1.9261
+      ],
+      "scroll": [
+        0.77,
+        0.77
+      ],
+      "color": "FFFFFF",
+      "alpha": 1,
+      "angle": 0,
+      "antialiasing": true,
+      "flipX": false,
+      "flipY": false,
+      "filters": 3
+    },
+    {
+      "type": "sprite",
+      "name": "home",
+      "image": "stages/cozy/home",
+      "x": 0,
+      "y": 0,
+      "scale": [
+        1.05,
+        1.05
+      ],
+      "scroll": [
+        1,
+        1
+      ],
+      "color": "FFFFFF",
+      "alpha": 1,
+      "angle": 0,
+      "antialiasing": true,
+      "flipX": false,
+      "flipY": false,
+      "filters": 3
+    },
+    {
+      "type": "dad"
+    },
+    {
+      "type": "boyfriend"
+    }
+  ]
+}
