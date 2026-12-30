@@ -4,7 +4,7 @@
       "anim": "idle",
       "name": "idle",
       "fps": 24,
-      "loop": true,
+      "loop": false,
       "indices": [],
       "offsets": [
         0,
@@ -13,8 +13,8 @@
     },
     {
       "anim": "singLEFT",
-      "name": "singLEFT",
-      "fps": 64,
+      "name": "idle",
+      "fps": 24,
       "loop": false,
       "indices": [],
       "offsets": [
@@ -24,8 +24,8 @@
     },
     {
       "anim": "singDOWN",
-      "name": "singDOWN",
-      "fps": 64,
+      "name": "idle",
+      "fps": 24,
       "loop": false,
       "indices": [],
       "offsets": [
@@ -35,8 +35,8 @@
     },
     {
       "anim": "singUP",
-      "name": "singUP",
-      "fps": 64,
+      "name": "idle",
+      "fps": 24,
       "loop": false,
       "indices": [],
       "offsets": [
@@ -46,8 +46,8 @@
     },
     {
       "anim": "singRIGHT",
-      "name": "singRIGHT",
-      "fps": 64,
+      "name": "idle",
+      "fps": 24,
       "loop": false,
       "indices": [],
       "offsets": [
