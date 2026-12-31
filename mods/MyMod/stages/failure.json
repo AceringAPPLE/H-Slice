@@ -33,15 +33,15 @@
       "type": "sprite",
       "name": "sword-bg",
       "image": "stages/failure/sword-bg",
-      "x": -152,
-      "y": -120,
+      "x": -134,
+      "y": -72,
       "scale": [
-        1.9285,
-        1.9261
+        1,
+        1
       ],
       "scroll": [
-        0.77,
-        0.77
+        1,
+        1
       ],
       "color": "FFFFFF",
       "alpha": 1,
